@@ -1,0 +1,17 @@
+{
+  "name": "beem-day-night-control",
+  "version": "0.1.15",
+  "description": "BEEM Utility for editing the world's day/night cycle on worldgen and using commands.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "SocialistBiscuit",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@minecraft/server": "^2.14.0-beta.1.27.0-preview.20",
+    "typescript": "^7.0.2"
+  }
+}

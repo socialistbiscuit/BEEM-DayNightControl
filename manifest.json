@@ -1,0 +1,49 @@
+{
+  "metadata": { "authors": ["SocialistBiscuit"] },
+  "format_version": 3,
+  "header": {
+    "name": "BEEM: Day Night Control",
+    "description": "BEEM Utility for editing the world's day/night cycle on worldgen and using commands.",
+    "uuid": "b5861bcc-1fc4-40e0-a02d-0778dbb3e23f",
+    "version": "0.1.15",
+    "min_engine_version": "1.21.130"
+  },
+  "modules": [
+    {
+      "description": "BEEM Data Module",
+      "type": "data",
+      "uuid": "33f4e22f-6d5b-4131-8ec7-37104edfdc78",
+      "version": "0.1.15"
+    },
+    {
+        "description": "BEEM JavaScript Module",
+        "type": "script",
+        "language": "javascript",
+        "uuid": "e989768a-a58d-45ae-abf4-41e281fe166f",
+        "version": "0.1.15",
+        "entry": "scripts/main.js"
+    }
+  ],
+  "settings": [
+    { "type": "label", "text": "§l§6BEEM§r: Day Night Cycle Control" },
+    { "type": "label", "text": "As of 7 December 2026, Mojang|Microsoft hasn't fixed a bug in the API which causes the packSettings object to return empty from main.ts" },
+    { "type": "label", "text": "Until then, use the following commands to modify BEEM settings." },
+    { "type": "label", "text": "/beem:daynight min_perday -- Set the Minutes In A Day slider." },
+    {
+      "type": "slider",
+      "text": "Minutes In A Day",
+      "name": "beem:minutes_in_a_day",
+      "min": 1,
+      "max": 240,
+      "step": 1,
+      "default": 20
+    },
+    { "type": "label", "text": "This slider won't work until the API updates."}
+  ],
+  "dependencies": [
+    {
+        "module_name": "@minecraft/server",
+        "version": "2.14.0-beta"
+    }
+  ]
+}
